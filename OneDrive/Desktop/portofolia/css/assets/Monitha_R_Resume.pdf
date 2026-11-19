@@ -1,0 +1,145 @@
+%PDF-1.4
+1 0 obj
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+  /Type /Pages
+  /Kids [3 0 R]
+  /Count 1
+>>
+endobj
+3 0 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  /MediaBox [0 0 595.28 841.89]
+  /Contents 4 0 R
+  /Resources <<
+    /Font <<
+      /F1 5 0 R
+      /F2 6 0 R
+    >>
+  >>
+>>
+endobj
+4 0 obj
+<<
+  /Length 1385
+>>
+stream
+BT
+/F1 22 Tf
+50 790 Td
+(MONITHA R) Tj
+0 -22 Td
+/F2 11 Tf
+(Computer Science Engineering Student - 2nd Year CSE) Tj
+0 -16 Td
+(Alva's Institute of Engineering and Technology, Moodbidri) Tj
+0 -16 Td
+(Email: monithargowda01@gmail.com | LinkedIn: linkedin.com/in/monithar01 | GitHub: github.com/monithargowda01) Tj
+
+0 -32 Td
+/F1 13 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -16 Td
+/F2 10 Tf
+(Dedicated 2nd-year CSE student at Alva's Institute of Engineering and Technology with a strong foundation in) Tj
+0 -14 Td
+(programming, web technologies, and software logic. Passionate about Web Development, Artificial) Tj
+0 -14 Td
+(Intelligence, Cybersecurity, and Software Development.) Tj
+
+0 -26 Td
+/F1 13 Tf
+(TECHNICAL SKILLS) Tj
+0 -16 Td
+/F2 10 Tf
+(Languages: C, Python, Java) Tj
+0 -14 Td
+(Web Technologies: HTML5, CSS3, JavaScript) Tj
+0 -14 Td
+(Databases: SQL) Tj
+0 -14 Td
+(Areas of Interest: Web Development, AI, Cybersecurity, Software Development) Tj
+
+0 -26 Td
+/F1 13 Tf
+(EDUCATION) Tj
+0 -16 Td
+/F2 10 Tf
+(Bachelor of Engineering in Computer Science and Engineering - 2nd Year) Tj
+0 -14 Td
+(Alva's Institute of Engineering and Technology | 2024 - 2028) Tj
+
+0 -26 Td
+/F1 13 Tf
+(FEATURED PROJECTS) Tj
+0 -16 Td
+/F1 11 Tf
+(1. Local Vendor Marketplace) Tj
+0 -14 Td
+/F2 10 Tf
+(Tech Stack: HTML, CSS, JavaScript, SQL) Tj
+0 -14 Td
+(- Built a community marketplace enabling local businesses to showcase inventory and receive local orders.) Tj
+0 -14 Td
+(- Designed responsive user interface and relational database schema for vendors and products.) Tj
+
+0 -22 Td
+/F1 11 Tf
+(2. Resume Parser and Analyzer) Tj
+0 -14 Td
+/F2 10 Tf
+(Tech Stack: Python, Text Processing, SQL) Tj
+0 -14 Td
+(- Developed automated resume extraction engine identifying candidate skills, qualifications, and contacts.) Tj
+0 -14 Td
+(- Computed candidate-to-job matching scores using keyword frequency and pattern matching algorithms.) Tj
+
+0 -22 Td
+/F1 11 Tf
+(3. Personal Portfolio Website) Tj
+0 -14 Td
+/F2 10 Tf
+(Tech Stack: HTML, CSS, JavaScript) Tj
+0 -14 Td
+(- Created an interactive, dark-themed responsive portfolio featuring animations, modals, and contact form.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Helvetica-Bold
+>>
+endobj
+6 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Helvetica
+>>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000262 00000 n 
+0000001699 00000 n 
+0000001770 00000 n 
+trailer
+<<
+  /Size 7
+  /Root 1 0 R
+>>
+startxref
+1836
+%%EOF

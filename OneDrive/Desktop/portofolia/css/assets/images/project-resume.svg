@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="scannerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.1" />
+    </linearGradient>
+    <filter id="glow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="360" rx="16" fill="url(#bgGrad2)" />
+  
+  <!-- Subtle code lines / matrix background -->
+  <g fill="#334155" opacity="0.25" font-family="'Courier New', monospace" font-size="11">
+    <text x="30" y="40">import spacy, re, json</text>
+    <text x="30" y="65">def analyze_resume(doc_stream):</text>
+    <text x="50" y="90">parsed = extract_entities(doc_stream)</text>
+    <text x="50" y="115">return compute_match_score(parsed)</text>
+  </g>
+
+  <!-- Left: Resume Document Preview with Scanning Effect -->
+  <g transform="translate(60, 45)">
+    <!-- Document shadow & base -->
+    <rect x="0" y="0" width="190" height="265" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.5" />
+    <!-- Header of doc -->
+    <circle cx="35" cy="35" r="14" fill="#6366f1" />
+    <rect x="58" y="24" width="80" height="8" rx="4" fill="#e2e8f0" />
+    <rect x="58" y="38" width="50" height="6" rx="3" fill="#94a3b8" />
+    
+    <!-- Divider -->
+    <line x1="20" y1="60" x2="170" y2="60" stroke="#334155" stroke-width="1" />
+    
+    <!-- Sections in Doc -->
+    <rect x="20" y="75" width="45" height="6" rx="3" fill="#38bdf8" />
+    <rect x="20" y="88" width="150" height="4" rx="2" fill="#64748b" />
+    <rect x="20" y="98" width="130" height="4" rx="2" fill="#64748b" />
+    <rect x="20" y="108" width="140" height="4" rx="2" fill="#64748b" />
+
+    <rect x="20" y="130" width="55" height="6" rx="3" fill="#a855f7" />
+    <rect x="20" y="143" width="135" height="4" rx="2" fill="#64748b" />
+    <rect x="20" y="153" width="115" height="4" rx="2" fill="#64748b" />
+
+    <rect x="20" y="175" width="50" height="6" rx="3" fill="#34d399" />
+    <!-- Skill pills inside doc -->
+    <rect x="20" y="188" width="38" height="14" rx="7" fill="#334155" />
+    <rect x="63" y="188" width="45" height="14" rx="7" fill="#334155" />
+    <rect x="113" y="188" width="40" height="14" rx="7" fill="#334155" />
+
+    <!-- Scanning Laser Line -->
+    <rect x="0" y="125" width="190" height="2" fill="#00f2fe" filter="url(#glow2)" />
+    <polygon points="0,125 190,125 190,85 0,85" fill="url(#scannerGrad)" />
+  </g>
+
+  <!-- Connecting Data Pipeline Flow -->
+  <path d="M 260 180 L 295 180" stroke="#00f2fe" stroke-width="2.5" stroke-dasharray="4,4" />
+  <polygon points="295,175 305,180 295,185" fill="#00f2fe" />
+
+  <!-- Right: AI Parser Dashboard & Analysis -->
+  <g transform="translate(315, 45)">
+    <rect x="0" y="0" width="225" height="265" rx="10" fill="#0f172a" stroke="#6366f1" stroke-width="1.5" />
+    
+    <!-- Parser Title Bar -->
+    <rect x="0" y="0" width="225" height="35" rx="10" fill="#1e1b4b" />
+    <text x="112" y="22" fill="#c7d2fe" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" text-anchor="middle">NLP Parsing Engine • Python</text>
+
+    <!-- Match Score Gauge -->
+    <g transform="translate(112, 85)">
+      <circle cx="0" cy="0" r="38" stroke="#334155" stroke-width="8" fill="none" />
+      <circle cx="0" cy="0" r="38" stroke="#8b5cf6" stroke-width="8" fill="none" stroke-dasharray="238" stroke-dashoffset="35" stroke-linecap="round" />
+      <text x="0" y="6" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="bold" text-anchor="middle">92%</text>
+      <text x="0" y="20" fill="#a5b4fc" font-family="'Segoe UI', sans-serif" font-size="8" text-anchor="middle">MATCH SCORE</text>
+    </g>
+
+    <!-- Extracted Skill Highlights -->
+    <text x="18" y="148" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="bold">EXTRACTED KEYWORDS</text>
+    
+    <g transform="translate(18, 158)">
+      <rect x="0" y="0" width="55" height="18" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+      <text x="27" y="12" fill="#38bdf8" font-family="'Segoe UI', sans-serif" font-size="9" text-anchor="middle">Python</text>
+
+      <rect x="62" y="0" width="45" height="18" rx="9" fill="#1e293b" stroke="#a855f7" stroke-width="1" />
+      <text x="84" y="12" fill="#a855f7" font-family="'Segoe UI', sans-serif" font-size="9" text-anchor="middle">Java</text>
+
+      <rect x="114" y="0" width="42" height="18" rx="9" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+      <text x="135" y="12" fill="#34d399" font-family="'Segoe UI', sans-serif" font-size="9" text-anchor="middle">SQL</text>
+      
+      <rect x="163" y="0" width="30" height="18" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+      <text x="178" y="12" fill="#fbbf24" font-family="'Segoe UI', sans-serif" font-size="9" text-anchor="middle">C</text>
+    </g>
+
+    <!-- Experience & Education Extracted -->
+    <rect x="18" y="190" width="190" height="28" rx="6" fill="#1e293b" />
+    <text x="28" y="208" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="9.5">🎓 2nd Year CSE • AIET</text>
+
+    <rect x="18" y="225" width="190" height="28" rx="6" fill="#1e293b" />
+    <text x="28" y="243" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="9.5">⚡ Candidate Match: Top 5%</text>
+  </g>
+</svg>

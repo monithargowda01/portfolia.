@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="avatarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="hoodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Glow -->
+  <circle cx="200" cy="200" r="180" fill="url(#avatarGlow)" />
+
+  <!-- Outer Ring with Tech Dash -->
+  <circle cx="200" cy="200" r="160" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" stroke-dasharray="8 6" opacity="0.6" />
+  <circle cx="200" cy="200" r="148" fill="#111827" stroke="#334155" stroke-width="2" />
+
+  <!-- Abstract Developer Avatar Art -->
+  <!-- Shoulders & Outfit -->
+  <path d="M 100 320 C 100 240, 300 240, 300 320 Z" fill="url(#hoodGrad)" stroke="#475569" stroke-width="1.5" />
+  <path d="M 160 260 L 200 300 L 240 260" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.8" />
+  
+  <!-- Neck -->
+  <rect x="180" y="210" width="40" height="40" rx="6" fill="#fbcfe8" opacity="0.8" />
+
+  <!-- Head / Face -->
+  <ellipse cx="200" cy="170" rx="55" ry="65" fill="#fbcfe8" />
+  
+  <!-- Modern Hair Style -->
+  <path d="M 140 160 C 135 100, 265 100, 260 160 C 265 190, 250 200, 250 200 C 240 160, 230 140, 200 140 C 170 140, 160 160, 150 200 C 150 200, 135 190, 140 160 Z" fill="#1e1b4b" />
+  <path d="M 145 155 Q 200 120 255 155" fill="none" stroke="#312e81" stroke-width="6" />
+
+  <!-- Modern Tech Glasses / Specs -->
+  <rect x="160" y="155" width="32" height="20" rx="6" fill="#0f172a" stroke="#06b6d4" stroke-width="2" />
+  <rect x="208" y="155" width="32" height="20" rx="6" fill="#0f172a" stroke="#06b6d4" stroke-width="2" />
+  <line x1="192" y1="165" x2="208" y2="165" stroke="#06b6d4" stroke-width="2" />
+  <!-- Glass Reflection -->
+  <line x1="165" y1="160" x2="185" y2="170" stroke="#ffffff" stroke-width="1.5" opacity="0.6" stroke-linecap="round" />
+  <line x1="213" y1="160" x2="233" y2="170" stroke="#ffffff" stroke-width="1.5" opacity="0.6" stroke-linecap="round" />
+
+  <!-- Friendly Smile -->
+  <path d="M 190 205 Q 200 215 210 205" fill="none" stroke="#be185d" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Tech Floating Badges around avatar -->
+  <!-- Code bracket badge left -->
+  <g transform="translate(65, 110)">
+    <circle cx="20" cy="20" r="20" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5" />
+    <text x="20" y="25" fill="#00f2fe" font-family="'Fira Code', monospace" font-size="13" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
+  </g>
+
+  <!-- AI / Brain badge right -->
+  <g transform="translate(300, 110)">
+    <circle cx="20" cy="20" r="20" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5" />
+    <text x="20" y="26" fill="#c084fc" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">⚡AI</text>
+  </g>
+
+  <!-- CSE Student badge bottom right -->
+  <g transform="translate(260, 270)">
+    <rect x="0" y="0" width="85" height="28" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5" />
+    <circle cx="14" cy="14" r="5" fill="#10b981" />
+    <text x="46" y="18" fill="#34d399" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="bold" text-anchor="middle">CSE AIET</text>
+  </g>
+</svg>
